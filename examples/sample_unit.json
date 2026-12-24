@@ -1,0 +1,84 @@
+{
+  "unit_code": "UNIT-101",
+  "title": "Small Network Basics (synthetic example)",
+  "level": 3,
+  "bands": [
+    "Pass",
+    "Merit",
+    "Distinction"
+  ],
+  "learning_outcomes": [
+    {
+      "id": "LO1",
+      "title": "Describe the parts of a small network",
+      "criteria": [
+        {
+          "id": "AC1.1",
+          "text": "Identify the devices in a small network",
+          "descriptors": {
+            "Pass": "Names each device.",
+            "Merit": "Explains what each device does.",
+            "Distinction": "Justifies the choice of each device."
+          }
+        },
+        {
+          "id": "AC1.2",
+          "text": "Describe how devices are addressed",
+          "descriptors": {
+            "Pass": "Gives a valid address for each device.",
+            "Merit": "Explains how the addresses were chosen.",
+            "Distinction": "Compares two addressing plans."
+          }
+        }
+      ]
+    },
+    {
+      "id": "LO2",
+      "title": "Build a small network",
+      "criteria": [
+        {
+          "id": "AC2.1",
+          "text": "Connect devices to a plan",
+          "descriptors": {
+            "Pass": "Connects the devices with some help.",
+            "Merit": "Connects the devices without help.",
+            "Distinction": "Connects the devices and improves the plan."
+          }
+        },
+        {
+          "id": "AC2.2",
+          "text": "Test the connections",
+          "descriptors": {
+            "Pass": "Runs a basic connectivity test.",
+            "Merit": "Records and explains the test results.",
+            "Distinction": ""
+          }
+        }
+      ]
+    },
+    {
+      "id": "LO3",
+      "title": "Maintain a small network",
+      "criteria": [
+        {
+          "id": "AC3.1",
+          "text": "Find and fix a fault",
+          "descriptors": {
+            "Pass": "Finds a fault from a checklist.",
+            "Merrit": "Finds a fault without a checklist.",
+            "Distinction": "Finds two related faults and explains the link."
+          }
+        },
+        {
+          "id": "AC3.2",
+          "text": "Keep a maintenance record",
+          "descriptors": {
+            "Pass": "Lists the work done.",
+            "Merit": "Records dates, causes and fixes.",
+            "Distinction": "Uses the record to plan future work."
+          }
+        }
+      ]
+    }
+  ]
+}

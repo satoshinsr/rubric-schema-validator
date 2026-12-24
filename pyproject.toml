@@ -1,0 +1,28 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "rubric-schema-validator"
+description = "Check a course assessment matrix for coverage gaps, orphan references and missing grading descriptors"
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "MIT" }
+dependencies = []
+dynamic = ["version"]
+
+[project.optional-dependencies]
+test = ["pytest"]
+
+[project.scripts]
+rubric-validator = "rubric_validator.cli:main"
+
+[tool.setuptools]
+packages = ["rubric_validator"]
+
+[tool.setuptools.dynamic]
+version = { attr = "rubric_validator.__version__" }
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["."]

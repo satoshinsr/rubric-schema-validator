@@ -1,0 +1,6 @@
+task_id,title,criteria,weight,band,level
+T1,Device identification sheet,AC1.1,20,Pass,3
+T2,Addressing plan,AC1.1;AC1.2,20,Merit,3
+T3,Practical build,AC1.1;AC2.1;AC2.2,30,Distinction,3
+T4,Fault finding log,AC1.1;AC3.1;AC4.1,20,Credit,3
+T5,Test record,AC2.2,10,Merit,2
